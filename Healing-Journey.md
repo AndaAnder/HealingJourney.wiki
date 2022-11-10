@@ -8,4 +8,4 @@ Here is my documentation
 |CODA|Codependents Anonymous|Anyone whose life has been affected by codependency|
 |ACA|Adult Children of Alcoholics|Those affected by alcoholic or dysfunctional families|
 
-
+![Woman in bubble-bath surrounded by men in tuxedo](https://github.com/AndaAnder/HealingJourney/blob/main/Melody%20Gardot.JPG)
