@@ -1,5 +1,11 @@
+
+
+#Table of Contents
+1. [Welcome to Healing Journey](#Welcome-to-healing-journey)
+2. [Support Groups](#Support-Groups)
+
 # Welcome to Healing Journey
-## Sub-title
+## Support Groups
 Here is my documentation
 
 |Acronym|Meaning|Description|
