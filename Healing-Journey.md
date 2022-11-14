@@ -6,13 +6,17 @@
 
 # Welcome to Healing Journey
 ## Support Groups
-Here is my documentation
+This list is not exhaustive. There are new support groups springing up regularly. These are simply the groups with which I've had the most contact.
 
 |Acronym|Meaning|Description|
 ---|---|---
 |COSA|COSA|Anyone whose life has been affected by problematic sexual behavior|
 |CODA|Codependents Anonymous|Anyone whose life has been affected by codependency|
 |ACA|Adult Children of Alcoholics|Those affected by alcoholic or dysfunctional families|
+|SAA|Sex Addicts Anonymous|Those who have experienced a lack of control over their sexual behaviour|
+|SLAA|Sex and Love Addicts|Those who have experienced a lack of control over their sexual and relational behaviour|
+|ACOSA|Adult Children of Sex Addicts|Those who grew up in surroundings affected by Sex Addiction|
+
 
 ## Get on a Zoom Call
 Generally speaking, the fellowship will make the Zoom Room link publicly available with the meeting schedule. 
